@@ -2,14 +2,12 @@
 
 Discord Rich Presence for **Audirvana Studio** on macOS — "Listening to Audirvana" with track, artist, album, cover art and a live progress bar.
 
-```
-┌──────────────────────────────────────────┐
-│ Listening to Audirvana                   │
-│ ┌────┐  Half Moon Bay                    │
-│ │ 🖼 │  Sun Kil Moon                     │
-│ └────┘  ▶ ━━━━━●────────── 0:30 / 6:53   │
-└──────────────────────────────────────────┘
-```
+<p align="center">
+  <img src="screenshots/discord-profile-activity.jpg" alt="Discord profile › Activity tab showing Listening to Audirvana with cover art and progress bar" width="720">
+</p>
+<p align="center">
+  <img src="screenshots/discord-profile-popout.jpg" alt="Discord profile popout showing the Audirvana listening card" width="340">
+</p>
 
 Works with the official Discord client **and** Equibop / Vesktop / arRPC. Single Swift binary, no runtime dependencies, runs as a per-user LaunchAgent, idles when Audirvana is closed.
 
@@ -71,7 +69,7 @@ make test      # Tests/*.swift + Sources/Core compiled into a tiny runner (no XC
 make probe     # build + probe
 ```
 
-Layout: `Sources/Core` = pure logic (models, config, normalizer, art parsers, presence builder, IPC framing, socket locator, seek detection); `Sources/App` = macOS glue (AppleScript client, IPC socket, artwork resolver, controller, CLI). Design notes: `docs/superpowers/specs/`.
+Layout: `Sources/Core` = pure logic (models, config, normalizer, art parsers, presence builder, IPC framing, socket locator, seek detection); `Sources/App` = macOS glue (AppleScript client, IPC socket, artwork resolver, controller, CLI); `Tests/` = unit tests; `launchd/` + `scripts/` = install bits.
 
 ## Troubleshooting
 
