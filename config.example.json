@@ -1,0 +1,15 @@
+{
+  "clientId": "692960586387947521",
+  "clientName": "Audirvana",
+  "sendName": "auto",
+  "statusDisplay": "name",
+  "pollIntervalSec": 15,
+  "pauseClearAfterSec": 600,
+  "itunesCountry": "US",
+  "artProviders": [
+    "itunes",
+    "deezer"
+  ],
+  "artUpload": "catbox",
+  "logLevel": "info"
+}
